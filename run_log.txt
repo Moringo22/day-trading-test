@@ -168,3 +168,4 @@
 2026-12-02 12:56 OK : 15 bougies ajoutées, 2062 trades simulés (530 en direct, 35 pris par le modèle).
 2026-12-02 13:01 OK : 15 bougies ajoutées, 2062 trades simulés (530 en direct, 35 pris par le modèle).
 2026-12-02 13:06 OK : 15 bougies ajoutées, 2062 trades simulés (530 en direct, 35 pris par le modèle).
+2026-12-02 13:11 OK : 15 bougies ajoutées, 2062 trades simulés (530 en direct, 35 pris par le modèle).
